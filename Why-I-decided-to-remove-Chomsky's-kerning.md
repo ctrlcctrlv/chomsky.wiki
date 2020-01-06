@@ -11,6 +11,6 @@ I realized that spacing is actually very important; having kerns without having 
 I might add some kerns in future, but this time we'll have a good foundation. Finally, Chomsky's spacing looks right to me. 🥳
 
 ![out](https://user-images.githubusercontent.com/838783/71818363-b7e1b580-30c3-11ea-99c7-e367ae502b37.png)
-<sup>Top line is new kerning.</sup>
+<sup>Top line is new spacing.</sup>
 
 Thanks to David Crossland for his advice on spacing methods. 
